@@ -1267,9 +1267,9 @@
         image: "image/hydra.jpg"
       },
       laser: {
-        label: "Laser & électrolyse",
+        label: "Laser",
         desc: "Épilation durable, détatouage et électrolyse de précision adaptés à chaque zone.",
-        image: "image/lasire.jpg"
+        image: "image/las.jpg"
       },
       onglerie: {
         label: "Onglerie",
@@ -1287,40 +1287,63 @@
         image: "image/telechargement.jpg"
       },
       vitamines: {
-        label: "Vitaminothérapie",
+        label: "Mésothérapie",
         desc: "Cures vitaminées ciblées pour l'éclat du teint, la vitalité et l'équilibre.",
         image: "image/vitamino.jpg"
       }
     };
 
     const services = [
-      { title: "HydraFace Simple", category: "visage", duration: "1 h", price: "600 MAD" },
-      { title: "Pack Soin Complet", category: "visage", duration: "1 h 15", price: "1 200 MAD" },
-      { title: "Microneedling", category: "visage", duration: "30 min", price: "600 MAD" },
-      { title: "Hollywood Peel au Laser", category: "visage", duration: "30 min", price: "500 MAD" },
+      { title: "HydraFace Simple", category: "visage", duration: "1 h", price: "400 MAD" },
+      { title: "Soin hydrafacial profond plus vitamin/collagen", category: "visage", duration: "1 h 15", price: "500 MAD" },
+      { title: "Microneedling", category: "visage", duration: "30 min", price: "700 MAD" },
+  
 
-      { title: "Épilation Laser", category: "laser", duration: "20 min à 1 h 30", price: "dès 300 MAD" },
-      { title: "Détatouage Laser", category: "laser", duration: "15 min à 30 min", price: "300 MAD" },
-      { title: "Électrolyse", category: "laser", duration: "15 min à 1 h", price: "dès 300 MAD" },
+      { title: "Épilation Laser", category: "laser", duration: "20 min à 1 h 30", price: "dès 200 MAD" },
+      { title: "Épilation Laser - Lèvre supérieure", category: "laser", duration: "10 à 15 min", price: "200 MAD (Forfait 6 séances : 1 000 MAD)" },
+      { title: "Épilation Laser - Menton", category: "laser", duration: "10 à 15 min", price: "200 MAD (Forfait 6 séances : 1 000 MAD)" },
+      { title: "Épilation Laser - Visage complet", category: "laser", duration: "20 à 30 min", price: "450 MAD (Forfait 6 séances : 2 250 MAD)" },
+      { title: "Épilation Laser - Cou", category: "laser", duration: "15 à 20 min", price: "300 MAD (Forfait 6 séances : 1 500 MAD)" },
+      { title: "Épilation Laser - Aisselles", category: "laser", duration: "15 à 20 min", price: "400 MAD (Forfait 6 séances : 2 000 MAD)" },
+      { title: "Épilation Laser - Maillot classique", category: "laser", duration: "20 à 30 min", price: "450 MAD (Forfait 6 séances : 2 250 MAD)" },
+      { title: "Épilation Laser - Demi-jambes", category: "laser", duration: "30 à 45 min", price: "600 MAD (Forfait 6 séances : 3 000 MAD)" },
+      { title: "Épilation Laser - Jambes complètes", category: "laser", duration: "45 min à 1 h", price: "1 000 MAD (Forfait 6 séances : 5 000 MAD)" },
+      { title: "Épilation Laser - Bras complets", category: "laser", duration: "30 à 45 min", price: "650 MAD (Forfait 6 séances : 3 250 MAD)" },
+      { title: "Épilation Laser - Avant-bras", category: "laser", duration: "20 à 30 min", price: "450 MAD (Forfait 6 séances : 2 250 MAD)" },
+      { title: "Épilation Laser - Ventre", category: "laser", duration: "20 à 30 min", price: "500 MAD (Forfait 6 séances : 2 500 MAD)" },
+      { title: "Épilation Laser - Dos", category: "laser", duration: "30 à 45 min", price: "800 MAD (Forfait 6 séances : 4 000 MAD)" },
+      { title: "Épilation Laser - Corps complet", category: "laser", duration: "1 h 15 à 1 h 30", price: "1 500 MAD (Forfait 6 séances : 7 500 MAD)" },
+   
+   
+     
+      { title: "Manucure + Semi-Permanent", category: "onglerie", duration: "45 min", price: "200 MAD" },
+      { title: "Pédicure Spa + Semi-Permanent", category: "onglerie", duration: "45 min", price: "250 MAD" },
+      { title: "Faux ongles permanent ", category: "onglerie", duration: "45 min", price: "120 MAD" },
+      { title: "Semi-permanent ", category: "onglerie", duration: "45 min", price: "100 MAD" },
 
-      { title: "Manucure + Semi-Permanent", category: "onglerie", duration: "45 min", price: "150 MAD" },
-      { title: "Pédicure Spa + Semi-Permanent", category: "onglerie", duration: "45 min", price: "200 MAD" },
-      { title: "BIAB sur Ongles Naturels", category: "onglerie", duration: "45 min", price: "200 MAD" },
-      { title: "Rallongement Gel / Capsules", category: "onglerie", duration: "1 h", price: "300 MAD" },
 
-      { title: "Hydra Glow", category: "avances", duration: "30 min", price: "1 000 MAD" },
-      { title: "Skin Renewal", category: "avances", duration: "30 min", price: "600 MAD" },
+
+
+
+      { title: "Hydra Glow", category: "avances", duration: "30 min", price: "800 MAD" },
       { title: "Salmon DNA Glow", category: "avances", duration: "30 min", price: "1 500 MAD" },
-      { title: "Lip Signature", category: "avances", duration: "30 min", price: "1 000 MAD" },
+      { title: "Lip Signature", category: "avances", duration: "30 min", price: "400 MAD" },
+      { title: "Skin Booster NCTF", category: "avances", duration: "40 min", price: "1500 MAD" },
+      { title: "PRP Visage", category: "avances", duration: "50 min", price: "800 MAD" },
+      { title: "PRP Cheveux", category: "avances", duration: "45 min", price: "700 MAD" },
 
-      { title: "Drainage Lymphatique + Lipocavitation", category: "corps", duration: "1 h", price: "400 MAD" },
-      { title: "Pack Drainage + Radiofréquence", category: "corps", duration: "1 h", price: "1 800 MAD" },
+
+
+      
+      
+    
+
+      { title: "Drainage Lymphatique ", category: "corps", duration: "1 h", price: "400 MAD" },
       { title: "Madérothérapie", category: "corps", duration: "1 h", price: "400 MAD" },
       { title: "Massage Relaxant", category: "corps", duration: "45 min", price: "350 MAD" },
 
-      { title: "GLOW DRIP", category: "vitamines", duration: "Soin IV", price: "1 000 DHR" },
-      { title: "SLIM DRIP", category: "vitamines", duration: "Soin IV", price: "900 DHR" },
-      { title: "ENERGY BOOST", category: "vitamines", duration: "Soin IV", price: "900 DHR" }
+      { title: "Fusion F Radiance – Mésothérapie", category: "vitamines", duration: "Soin IV", price: "1 200 MAD" },
+      { title: "Contour des yeux – Mésothérapie", category: "vitamines", duration: "Soin IV", price: "1000 MAD" },
     ];
 
     let activeCategory = "visage";
